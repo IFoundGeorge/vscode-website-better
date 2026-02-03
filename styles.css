@@ -163,3 +163,38 @@ body {
   transform: scale(0.97);
 }
 
+/* CREDIT */
+.credit {
+  position: fixed;
+  right: 14px;
+  bottom: 12px;
+  background: rgba(0,122,204,0.12);
+  color: #cfe9ff;
+  font-size: 0.85rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,122,204,0.18);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 18px rgba(0,122,204,0.06);
+  opacity: 0.92;
+  transition: transform .18s ease, opacity .18s ease;
+  z-index: 60;
+}
+
+.credit:hover {
+  transform: translateY(-4px);
+  opacity: 1;
+}
+
+/* Typing cursor */
+.credit {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.credit .cursor {
+  display: inline-block;
+  margin-left: 6px;
+  color: #cfe9ff;
+  animation: blink 1s steps(1) infinite;
+}
+
