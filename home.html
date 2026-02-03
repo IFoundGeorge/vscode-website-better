@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visual Studio Code</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+
+    <link rel="stylesheet" href="home.css" />
+</head>
+
+<body>
+
+    <div class="page-transition"></div>
+
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="/images/vscode-logo.png" alt="VS Code Logo">
+            <span>Visual Studio Code</span>
+        </div>
+
+        <nav>
+            <a href="#">Docs</a>
+            <a href="#">Updates</a>
+            <a href="#">Extensions</a>
+            <a href="#">Download</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Code Faster.<br>Build Better.</h1>
+            <p>
+                Visual Studio Code is a lightweight but powerful source code editor
+                with built-in support for JavaScript, TypeScript, and Node.js.
+            </p>
+
+            <button class="download-btn">Download for Windows</button>
+        </div>
+
+        <div class="editor">
+            <div class="editor-top">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+
+                <div class="tabs">
+                    <span class="tab active">index.html</span>
+                    <span class="tab">style.css</span>
+                </div>
+            </div>
+
+            <div class="editor-body">
+                <div class="sidebar">
+                    <div class="icon">📄</div>
+                    <div class="icon">🔍</div>
+                    <div class="icon">🔀</div>
+                    <div class="icon">🧩</div>
+                </div>
+
+                <pre class="code">
+  <span id="typing"></span><span class="cursor">|</span>
+</pre>
+            </div>
+
+            <div class="status-bar">
+                <span>Ln 1, Col 1</span>
+                <span>UTF-8</span>
+                <span>HTML</span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features">
+        <h2 class="scroll-reveal">Why Developers Love VS Code</h2>
+
+        <div class="feature-grid">
+            <div class="feature-card scroll-reveal">
+                <h3>⚡ Fast & Lightweight</h3>
+                <p>Launch instantly and stay responsive even on large projects.</p>
+            </div>
+
+            <div class="feature-card scroll-reveal">
+                <h3>🧩 Powerful Extensions</h3>
+                <p>Customize your workflow with thousands of community extensions.</p>
+            </div>
+
+            <div class="feature-card scroll-reveal">
+                <h3>🐞 Built-in Debugging</h3>
+                <p>Debug code directly in the editor with breakpoints and call stacks.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- STATS -->
+    <section class="stats">
+        <div class="stat scroll-reveal">
+            <span class="count" data-target="50000000" data-format="compact">0</span>
+            <p>Monthly Users</p>
+        </div>
+        <div class="stat scroll-reveal">
+            <span class="count" data-target="30000" data-format="compact">0</span>
+            <p>Extensions</p>
+        </div>
+        <div class="stat scroll-reveal">
+            <span class="count" data-target="100" data-suffix="%">0</span>
+            <p>Free & Open Source</p>
+        </div>
+    </section>
+
+    <!-- WORKFLOW -->
+    <section class="workflow">
+        <h2 class="scroll-reveal">Your Entire Workflow. One Editor.</h2>
+
+        <div class="workflow-grid">
+            <div class="workflow-item scroll-reveal">
+                <span>🧠</span>
+                <h3>Smart IntelliSense</h3>
+                <p>Context-aware code completion powered by language services.</p>
+            </div>
+
+            <div class="workflow-item scroll-reveal">
+                <span>🛠️</span>
+                <h3>Integrated Terminal</h3>
+                <p>Run commands, scripts, and tools without leaving your editor.</p>
+            </div>
+
+            <div class="workflow-item scroll-reveal">
+                <span>🔁</span>
+                <h3>Git Built-In</h3>
+                <p>Stage, commit, and push changes with visual diff support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="languages">
+        <h2>Built for Every Stack</h2>
+
+        <div class="lang-fade"> <!-- NEW WRAPPER -->
+            <div class="lang-carousel">
+                <button class="arrow left" aria-label="Previous">‹</button>
+
+                <div class="lang-track" id="langTrack">
+                    <div class="lang-card">
+                        <i class="devicon-html5-plain"></i>
+                        <h3>HTML</h3>
+                        <p>Structure your web with clean, semantic markup.</p>
+                    </div>
+
+                    <div class="lang-card">
+                        <i class="devicon-css3-plain"></i>
+                        <h3>CSS</h3>
+                        <p>Design responsive layouts and animations.</p>
+                    </div>
+
+                    <div class="lang-card">
+                        <i class="devicon-javascript-plain"></i>
+                        <h3>JavaScript</h3>
+                        <p>Bring interactivity and logic to the web.</p>
+                    </div>
+
+                    <div class="lang-card">
+                        <i class="devicon-typescript-plain"></i>
+                        <h3>TypeScript</h3>
+                        <p>Scale JavaScript with strong typing.</p>
+                    </div>
+
+                    <div class="lang-card">
+                        <i class="devicon-python-plain"></i>
+                        <h3>Python</h3>
+                        <p>Write readable code for automation and AI.</p>
+                    </div>
+
+                    <div class="lang-card">
+                        <i class="devicon-java-plain"></i>
+                        <h3>Java</h3>
+                        <p>Build reliable, enterprise-grade applications.</p>
+                    </div>
+                </div>
+
+                <button class="arrow right" aria-label="Next">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTEGRATIONS -->
+
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <h2 class="scroll-reveal">Loved by Developers Worldwide</h2>
+
+        <div class="testimonial-grid">
+            <div class="testimonial scroll-reveal">
+                <p>
+                    “VS Code completely changed how fast I build projects.
+                    It feels like the editor understands me.”
+                </p>
+                <span>— Frontend Developer</span>
+            </div>
+
+            <div class="testimonial scroll-reveal">
+                <p>
+                    “The extension ecosystem is insane.
+                    I can turn VS Code into anything I need.”
+                </p>
+                <span>— Full-Stack Engineer</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA -->
+    <section class="cta scroll-reveal">
+        <h2>Ready to Level Up Your Coding?</h2>
+        <button class="download-btn">Download VS Code</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer scroll-reveal">
+        <p>© 2026 Visual Studio Code — Built for Developers</p>
+        <div class="footer-links">
+            <a href="#">Docs</a>
+            <a href="#">GitHub</a>
+            <a href="#">Privacy</a>
+            <a href="#">License</a>
+        </div>
+    </footer>
+
+
+
+</body>
+<script src="home.js"></script>
+
+</html>
